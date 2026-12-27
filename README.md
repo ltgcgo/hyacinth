@@ -1,7 +1,7 @@
 # Hyacinth
 💨 Build web projects with speed.
 
-Documentation available at [kb.ltgc.cc](https://kb.ltgc.cc/hyacinth/).
+Documentation available at [kb.ltgc.cc](https://kb.ltgc.cc/hyacinth/). Now in SHA-256!
 
 ## Key features
 - No BS configurations, just write your code and build.
